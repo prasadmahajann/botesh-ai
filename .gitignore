@@ -1,0 +1,35 @@
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local environments
+.venv/
+env/
+venv/
+ENV/
+
+# Database files
+*.db
+*.sqlite
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Node modules (from sub-projects)
+node_modules/
+**/node_modules/
+
+# Sub-projects (unrelated to Botesh)
+spring-employee-api/
+student-crud-app/
+
+# Misc
+*.log
+package-lock.json
